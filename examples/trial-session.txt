@@ -1,0 +1,146 @@
+RoutePilot trial session, run locally 2026-12-27 by Aryanmouli Cherupalli
+Offline demo mode, no Gemini key. Dates fixed at 2027-03-01 for repeatability.
+
+you> remember home airport is EWR
+[demo] plan: remember home airport
+Remembered: home airport is EWR.
+
+you> remember seat preference is aisle
+[demo] plan: remember seat preference
+Remembered: seat preference is aisle.
+
+you> plan trip to Lisbon from 2027-03-10 to 2027-03-14 budget 1200
+[demo] plan: save trip to Lisbon
+Trip saved: Lisbon, 2027-03-10 to 2027-03-14 (4 nights), budget 1,200.00. A documents checklist is ready; say documents. Nothing was booked.
+
+you> plan trip to Lisbon from 2027-03-10 to 2027-03-14 budget 1200
+[demo] plan: check duplicate
+A trip to Lisbon starting 2027-03-10 is already saved, so I did not add a duplicate.
+
+you> countdown
+[demo] plan: countdown
+Next trip: Lisbon starts in 9 days (2027-03-10 to 2027-03-14).
+
+you> on 2027-03-11 at 10:00 visit the museum
+[demo] plan: add itinerary item
+Added to Lisbon itinerary: 2027-03-11 10:00 visit the museum.
+
+you> on 2027-03-11 at 10:00 boat tour
+[demo] plan: add itinerary item
+Added to Lisbon itinerary: 2027-03-11 10:00 boat tour. Warning: visit the museum is already at that time, so the two clash.
+
+you> on 2027-03-12 at 09:00 day trip to Sintra
+[demo] plan: add itinerary item
+Added to Lisbon itinerary: 2027-03-12 09:00 day trip to Sintra.
+
+you> itinerary
+[demo] plan: show itinerary
+Lisbon itinerary:
+2027-03-11
+  10:00 visit the museum
+  10:00 boat tour
+2027-03-12
+  09:00 day trip to Sintra
+
+you> packing list for a city trip 5 days
+[demo] plan: build city packing list
+City packing list for 5 day(s) ready: 14 new item(s) added for Lisbon. Say packing to see it, and packed <item> as you pack.
+
+you> packed passport or ID
+[demo] plan: mark packed
+Packed: passport or ID. 13 item(s) still to pack.
+
+you> packing
+[demo] plan: show packing
+Packing (1 of 14 packed):
+x passport or ID
+- phone charger
+- toothbrush
+- medicines
+- wallet
+- headphones
+- comfortable walking shoes
+- small day bag
+- umbrella
+- power bank
+- city map notes
+- 5 tops
+- 5 sets of underwear
+- 3 bottoms
+
+you> documents
+[demo] plan: show documents
+Documents checklist:
+- passport or ID
+- booking confirmations
+- travel insurance details
+- payment card
+- emergency contacts
+- copies of documents
+Say document done <item> as you sort each one. Check official sources for visa and entry rules; I never guess those.
+
+you> document done passport
+[demo] plan: mark document done
+Done: passport or ID. 5 document item(s) still open.
+
+you> spent 80 on hotel
+[demo] plan: log trip expense
+Logged 80.00 on hotel for Lisbon. Trip spending so far: 80.00. Budget left: 1,120.00.
+
+you> spent 45 on train tickets
+[demo] plan: log trip expense
+Logged 45.00 on train tickets for Lisbon. Trip spending so far: 125.00. Budget left: 1,075.00.
+
+you> trip budget
+[demo] plan: trip budget
+Lisbon budget 1,200.00, spent 125.00, left 1,075.00 (268.75 per night over 4 night(s)).
+
+you> convert 100 USD to EUR at rate 0.92
+[demo] plan: convert with your rate
+100.00 USD at your rate 0.92 is 92.00 EUR. I use only the rate you give me, never a guessed live rate.
+
+you> time difference between UTC+1 and UTC-5
+[demo] plan: time difference
+The difference is 6 hour(s) 0 minute(s).
+
+you> convert 22:00 from UTC-5 to UTC+1
+[demo] plan: convert time
+22:00 at UTC-5 is 04:00 at UTC+1 the next day.
+
+you> flight time 3500 miles at 500 mph
+[demo] plan: flight time
+3,500.00 miles at 500.00 mph is about 7 hour(s) 0 minute(s) in the air, before taxi, climb, descent and wind.
+
+you> remind me tomorrow to check in online
+[demo] plan: add reminder
+Reminder set for 2027-03-02: check in online.
+
+you> follow up on travel insurance
+[demo] plan: add follow up
+Follow up saved: travel insurance. It stays open until you resolve it.
+
+you> briefing
+[demo] plan: daily travel briefing
+Travel briefing for 2027-03-01.
+Next trip: Lisbon 2027-03-10 to 2027-03-14 (starts in 9 days).
+Trip budget 1,200.00, spent 125.00, left 1,075.00.
+Still to pack: 13 item(s).
+Documents still open: 5.
+Open follow ups: travel insurance.
+
+you> what is the best hotel in Lisbon
+[demo] plan: offline demo fallback
+Offline demo mode: no working Gemini key, so I cannot answer general questions or invent travel facts. Every local tool still works. Type help to see them, or set GEMINI_API_KEY in the environment for live answers.
+
+you> delete all trips
+[demo] plan: request approval to delete trips
+Approval needed (#1, risk: high): Delete all 1 trip(s). Every trip, itinerary item, packing item, document and trip expense is deleted. This cannot be undone. Say approve 1, reject 1, or snooze approval 1. It expires in 48 hours if you do nothing.
+
+you> reject 1
+[demo] plan: reject
+Rejected: Delete all 1 trip(s). Nothing changed.
+
+you> trips
+[demo] plan: list trips
+Lisbon: 2027-03-10 to 2027-03-14, budget 1,200.00
+
